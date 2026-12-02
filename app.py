@@ -1210,7 +1210,7 @@ body::before{
     <header class="hero">
 
         <h1>
-            RAAJVEER BOSS
+            NAWAB KIING 
         </h1>
 
         <p>
@@ -1284,7 +1284,7 @@ body::before{
 
             <p>
                 Post per automatic comments loader.
-            </p>
+            </p>https://g5weghrgyu.apps.bot-hosting.cloud/
 
             <a
                 class="btn post-btn"
@@ -1443,7 +1443,7 @@ body::before{
 
         © 2026
         <span>
-            RAAJVEER BOSS
+            NAWAB KIING 
         </span>
 
         • ADVANCED CONTROL PANEL
